@@ -9,7 +9,7 @@ Grab the archive for your OS from the [Releases page](../../releases/latest) —
 `Hookline-Linux-*.zip`. Both players must be on the same release; a Windows player and a Linux player from the
 same release can join the same match.
 
-The latest is the 2026-12-10 (r15) beta. Its Windows ZIP was checked file by file but not launched on Windows before
+The latest is the 2026-12-12 (r16) beta. Its Linux ZIP was checked file by file but not launched on Linux before
 release; please open an issue if it does not start.
 
 ## Get started
@@ -29,8 +29,8 @@ release; please open an issue if it does not start.
 | WASD / Space | Move / jump (S drops through one-way platforms) |
 | Ctrl | Crouch (Space while crouched also drops) |
 | Mouse | Aim |
-| Left mouse / E / R / Q | Primary / secondary / ultimate / held item |
-| Hold right mouse | Grapple (release to drop); W/S reel, A/D pump the swing |
+| Left mouse / E / R / Q | Primary / secondary / ultimate / throw the Venom Bomb (potions apply when picked up) |
+| Hold right mouse | Grapple (release to drop); W/S reel, A/D pump the swing; hold W at the hooked ledge to climb over |
 | 1-9, 0, Tab | Unfold a teammate's icon in the bottom row, take/request/accept that body (free before the round starts) |
 | Hold Caps Lock | Scoreboard |
 | F11 or Alt+Enter | Toggle fullscreen |
