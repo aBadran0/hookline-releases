@@ -1,0 +1,15 @@
+{
+	"taverns": [
+		{"name": "Hall of the Keep", "region": "Frankfurt", "host": "38.60.250.178", "port": 3478}
+	],
+	"versions": [
+		{"version": "r20", "number": 20, "protocol": 12, "notes": [
+			"Hold S to keep falling through platforms",
+			"A Venom Flask thrown too far lands at 8 tiles, and the cursor marks the spot",
+			"Your arrows and bolts leave from your body, even at high ping",
+			"The champion list is on the left edge of the screen",
+			"Larger text in matches, lobbies and results",
+			"The training yard has a new layout"
+		]}
+	]
+}
