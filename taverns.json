@@ -1,8 +1,13 @@
 {
 	"taverns": [
-		{"name": "Hall of the Keep", "region": "Frankfurt", "host": "38.60.250.178", "port": 3478}
+		{"name": "Hall of the Keep", "region": "Frankfurt", "host": "38.60.250.178", "port": 3478, "accounts": true}
 	],
 	"versions": [
+		{"version": "r21", "number": 21, "protocol": 13, "notes": [
+			"Sign in with Discord or Google to enter the tavern",
+			"A friends list: see who is online and invite them to your party",
+			"The King's welcome now leads to the training yard and a first lesson"
+		]},
 		{"version": "r20", "number": 20, "protocol": 12, "notes": [
 			"Hold S to keep falling through platforms",
 			"A Venom Flask thrown too far lands at 8 tiles, and the cursor marks the spot",
