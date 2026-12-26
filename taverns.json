@@ -3,18 +3,15 @@
 		{"name": "Hall of the Keep", "region": "Frankfurt", "host": "38.60.250.178", "port": 3478, "accounts": true}
 	],
 	"versions": [
+		{"version": "r22", "number": 22, "protocol": 14, "notes": [
+			"The enemy's champions are on the right of the screen, with their health while your team sees them",
+			"Hookline has a Discord server: find the link on hookline-game.com",
+			"Minor bug fixes"
+		]},
 		{"version": "r21", "number": 21, "protocol": 13, "notes": [
 			"Sign in with Discord or Google to enter the tavern",
 			"A friends list: see who is online and invite them to your party",
 			"The King's welcome now leads to the training yard and a first lesson"
-		]},
-		{"version": "r20", "number": 20, "protocol": 12, "notes": [
-			"Hold S to keep falling through platforms",
-			"A Venom Flask thrown too far lands at 8 tiles, and the cursor marks the spot",
-			"Your arrows and bolts leave from your body, even at high ping",
-			"The champion list is on the left edge of the screen",
-			"Larger text in matches, lobbies and results",
-			"The training yard has a new layout"
 		]}
 	]
 }
